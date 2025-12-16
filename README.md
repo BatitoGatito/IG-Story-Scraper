@@ -24,22 +24,7 @@ This is the backend service for IG Story Grabber. It logs into Instagram, downlo
 
 2. **Configure environment variables:**
 
-   - Create a `.env` file in the `scraper/` directory (see below for example)
-   - Required:
-     - `API_SECRET` — Secret for securing API endpoints
-     - (Optional) `PORT` — Port to run the API server (default: 9513)
-
-   Example `.env`:
-
-   ```env
-   API_SECRET=changeme
-   PORT=9513
-   ```
-
-3. **Configure Instagram accounts and targets:**
-   - Edit `src/index.ts`:
-     - Fill in the `accounts` array with your Instagram login(s)
-     - Fill in the `targetUsernames` array with the usernames whose stories you want to scrape
+   - Create a `.env` file in the root directory, and copy the values from `.env.example`
 
 ## Running
 
